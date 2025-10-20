@@ -1,0 +1,6 @@
+﻿ID;Full Name;Email;Gender;Date of Birth;Last Visit;Phone Number;Age;Pathology
+3;Test 1;mridet@gmail.com;Female;1972-01-01;2014-08-10 15:02:00;05 20 20 20 20;53;Parkinson
+5;Test Test;test@gmail.com;Female;1964-04-25;2024-01-01T10:48:00;05 20 20 20 20;61;Parkinson
+6;Saada Samir;samir@gmail.com;Male;2002-07-11;2023-01-01T09:35:00;05 20 20 30 30;22;HC
+7;Taourirt Hamza;hamza@gmail.com;Male;2000-01-01;2025-01-01T14:02:00;05 20 50 50 50;25;Mild Cognitive Impairment
+8;johnathan;smith;Male;1975-01-01;2000-01-01 00:00:00;021345679;50;PD
